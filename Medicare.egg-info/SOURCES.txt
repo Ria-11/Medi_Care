@@ -1,0 +1,6 @@
+setup.py
+Medicare.egg-info/PKG-INFO
+Medicare.egg-info/SOURCES.txt
+Medicare.egg-info/dependency_links.txt
+Medicare.egg-info/requires.txt
+Medicare.egg-info/top_level.txt
